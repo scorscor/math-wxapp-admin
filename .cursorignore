@@ -1,0 +1,8 @@
+# Cursor忽略配置
+# 注释掉或删除您不想忽略的文件类型
+
+# 以下是默认忽略的一些文件，取消注释表示不再忽略
+*.env*
+*.env.development
+*.env.production
+*.env.local 
